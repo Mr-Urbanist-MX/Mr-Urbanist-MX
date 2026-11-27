@@ -1,11 +1,9 @@
-::: {align="center"}
 # ¡Hola! Soy Mr-Urbanist-MX 👋
 
 ### 🏙️ Urbanismo · 🌎 Geoinformática · 🛰️ Análisis geoespacial · 💻 Tecnología
 
 **Urbanista \| Análisis territorial \| Sistemas de Información
 Geográfica**
-:::
 
 ------------------------------------------------------------------------
 
@@ -137,8 +135,6 @@ Participación en cartografía y procesos de participación ciudadana.
 
 ------------------------------------------------------------------------
 
-::: {align="center"}
 *«Comprender el territorio a través de los datos, transformar la
 información en conocimiento y utilizar la tecnología para construir
 mejores ciudades».*
-:::
