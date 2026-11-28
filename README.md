@@ -1,18 +1,15 @@
-# ¡Hola! Soy Mr-Urbanist-MX 👋
+# Me presento, soy Diego Armando Salazar González (Mr-Urbanist-MX)
 
-### 🏙️ Urbanismo · 🌎 Geoinformática · 🛰️ Análisis geoespacial · 💻 Tecnología
-
-**Urbanista \| Análisis territorial \| Sistemas de Información
-Geográfica**
+### Urbanista |  Sistemas de Información Geográfica | Percepción Remota | Desarrollo WEB enfocada en  Geovisores | Desarrollo WEB enfocada en  Geovisores | Análisis Territorial
 
 ------------------------------------------------------------------------
 
-## 👨‍💻 Perfil profesional
+## Perfil profesional
 
 Soy urbanista egresado de la **Facultad de Arquitectura de la
 Universidad Nacional Autónoma de México (UNAM)**, con especial interés y
-experiencia en análisis territorial, sistemas de información geográfica,
-percepción remota y análisis de datos espaciales.
+experiencia en Análisis Territorial, Sistemas de Información Geográfica,
+Percepción Remota (Multiespectral y de Apertura Sintética) y Programación WEB de Código Abierto.
 
 Mi trabajo se enfoca en comprender las dinámicas del territorio mediante
 herramientas geoespaciales, métodos de análisis urbano y soluciones
@@ -23,74 +20,78 @@ Me interesa particularmente la relación entre ciudad, territorio,
 sociedad y tecnología, así como el desarrollo de metodologías para
 estudiar fenómenos urbanos y socioambientales.
 
-## 🧑‍💻 Sobre mí
+## Sobre mí
 
--   🏙️ Urbanista con experiencia en desarrollo urbano y análisis
+-   Urbanista con experiencia en desarrollo urbano y análisis
     territorial.
--   🌎 Especializado en Sistemas de Información Geográfica (SIG).
--   🛰️ Experiencia en percepción remota y procesamiento de información
+-   Especializado en Sistemas de Información Geográfica (SIG).
+-   Experiencia en percepción remota y procesamiento de información
     geoespacial.
--   📊 Interesado en análisis de datos, cartografía y modelación
+-   Interesado en análisis de datos, cartografía y modelación
     territorial.
--   💻 Exploro la programación como herramienta para resolver problemas
+-   Exploro la programación como herramienta para resolver problemas
     urbanos.
--   🎓 Egresado de la Facultad de Arquitectura de la UNAM.
+-   Egresado de la Facultad de Arquitectura de la UNAM.
 
-## 🛠️ Herramientas y tecnologías
+## Herramientas y tecnologías
 
-### 🌎 Sistemas de Información Geográfica y percepción remota
+### Sistemas de Información Geográfica y percepción remota
 
 -   ArcGIS
 -   QGIS
 -   DepthmapX
 -   SNAP
 
-### 💻 Programación y desarrollo
+### Programación y desarrollo
 
 -   Python
 -   R / RStudio
 -   Visual Studio Code
 
-### 🎨 Diseño y representación gráfica
+### Diseño y representación gráfica
 
 -   Adobe Photoshop
 -   Adobe Illustrator
 -   AutoCAD
 
-### 📊 Análisis de datos y ofimática
+### Análisis de datos y ofimática
 
 -   SPSS
 -   Microsoft Office
 
-## 🏢 Experiencia profesional
+## Experiencia profesional
+
+### IPDP Instituto de Planeación Democrática y Prospectiva --- Ciudad de México
+
+*Noviembre de 2026 -- Actualidad*
+
+**Áreas de trabajo:** Análisis de la Información Geográfica y Estadística
 
 ### Dirección de Desarrollo Urbano --- Naucalpan de Juárez
 
-*Diciembre de 2024 -- Actualidad*
+*Diciembre de 2024 -- Octubre de 2025*
 
-**Áreas de trabajo:** Urbanismo · Geoestadística · Normatividad urbana.
+**Áreas de trabajo:** Geoestadística y Normatividad urbana.
 
 ### Servicio y Consultoría Especializados del Carmen (SYCEC)
 
 *Octubre de 2023 -- Noviembre de 2024*
 
-**Áreas de trabajo:** Urbanismo · Análisis de datos · Programación ·
-Desarrollo web.
+**Áreas de trabajo:** Análisis de datos · Programación · Desarrollo web.
 
 ### Programa Universitario de Estudios sobre la Ciudad (PUEC --- UNAM)
 
 *Julio de 2022 -- Septiembre de 2023*
 
-**Áreas de trabajo:** Urbanismo · Análisis de datos · Cartografía
-participativa.
+**Áreas de trabajo:** Urbanismo · Análisis de datos · Cartografía participativa.
 
 ### Carlos Corral y Asociados, S. C.
 
 *Marzo de 2020 -- Junio de 2022*
 
-**Área de trabajo:** Urbanismo.
+**Área de trabajo:** Urbanismo
 
-## 🎓 Formación académica
+## Formación académica
 
 ### Licenciatura en Urbanismo
 
@@ -99,7 +100,7 @@ participativa.
 
 Agosto de 2016 -- Abril de 2024.
 
-## 📚 Investigación y publicaciones
+## Investigación y publicaciones
 
 ### Aplicación de la Metodología AHP para el Análisis del Riesgo Socioambiental y de la Estructura Urbana en la Zona Metropolitana de Durango
 
@@ -113,25 +114,26 @@ Trabajo de tesis.
 
 Participación en cartografía y procesos de participación ciudadana.
 
-## 🔎 Áreas de interés
+## Áreas de interés
 
 -   Cartografía y análisis espacial.
 -   Planeación y desarrollo urbano.
 -   Sistemas de Información Geográfica.
--   Percepción remota.
+-   Percepción Remota.
 -   Geoestadística.
 -   Riesgos urbanos y socioambientales.
 -   Análisis de datos territoriales.
--   Programación aplicada al urbanismo.
+-   Programación WEB aplicada al urbanismo.
 
-## 🌐 Idiomas
+## Idiomas
 
 -   **Español:** Nativo.
--   **Inglés:** 85 % (según autoevaluación curricular).
+-   **Inglés:** Intermedio.
 
-## 🤝 Conecta conmigo
+## Conecta conmigo
 
--   💻 **GitHub:** [@Mr-Urbanist-MX](https://github.com/Mr-Urbanist-MX)
+-   **GitHub:** [@Mr-Urbanist-MX](https://github.com/Mr-Urbanist-MX)
+-   **LinkendIN:** [Diego Armando Salazar González](https://www.linkedin.com/in/diego-armando-salazar-gonzález)
 
 ------------------------------------------------------------------------
 
